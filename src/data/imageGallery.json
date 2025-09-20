@@ -1,0 +1,30 @@
+{
+    "imageGallery": [
+      {
+        "id": "1",
+        "title": "Kitchen",
+        "imageUrl": "./src/assets/image/galleryImg1.jpg"
+        
+      },
+      {
+        "id": "2",
+        "title": "Bathroom",
+        "imageUrl": "./src/assets/image/galleryImg2.jpg"
+      },
+      {
+        "id": "3",
+        "title": "Dinning",
+        "imageUrl": "./src/assets/image/galleryImg3.jpg"
+      },
+      {
+        "id": "4",
+        "title": "Bedroom",
+        "imageUrl":"./src/assets/image/galleryImg4.jpg"
+      },
+      {
+        "id": "5",
+        "title": "Storeroom",
+        "imageUrl": "./src/assets/image/galleryImg5.jpg"
+      }   
+    ]
+  }

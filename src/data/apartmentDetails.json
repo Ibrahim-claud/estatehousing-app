@@ -1,0 +1,85 @@
+{
+    "apartmentDetails": [
+      {
+        "id": "50",
+        "area": "900m2",
+        "bedrooms": "5",
+        "bathrooms": "3",
+        "garden": "120m2",
+        "availability": "Available"
+      },
+      {
+        "id": "51",
+        "area": "900m2",
+        "bedrooms": "5",
+        "bathrooms": "3",
+        "garden": "120m2",
+        "availability": "Available"
+      },
+      {
+        "id": "52",
+        "area": "900m2",
+        "bedrooms": "5",
+        "bathrooms": "3",
+        "garden": "120m2",
+        "availability": "Available"
+      },
+      {
+        "id": "53",
+        "area": "900m2",
+        "bedrooms": "6",
+        "bathrooms": "3",
+        "garden": "150m2",
+        "availability": "Sold"
+      },
+      {
+        "id": "54",
+        "area": "900m2",
+        "bedrooms": "6",
+        "bathrooms": "3",
+        "garden": "150m2",
+        "availability": "Available"
+      },
+      {
+        "id": "55",
+        "area": "900m2",
+        "bedrooms": "6",
+        "bathrooms": "3",
+        "garden": "150m2",
+        "availability": "Available"
+      },
+      {
+        "id": "56",
+        "area": "1040m2",
+        "bedrooms": "7",
+        "bathrooms": "4",
+        "garden": "190m2",
+        "availability": "Sold"
+      },
+      {
+        "id": "57",
+        "area": "1040m2",
+        "bedrooms": "7",
+        "bathrooms": "4",
+        "garden": "190m2",
+        "availability": "Available"
+      },
+      {
+        "id": "58",
+        "area": "1260m2",
+        "bedrooms": "8",
+        "bathrooms": "5",
+        "garden": "220m2",
+        "availability": "Sold"
+      },
+      {
+        "id": "59",
+        "area": "1260m2",
+        "bedrooms": "8",
+        "bathrooms": "5",
+        "garden": "220m2",
+        "availability": "Sold"
+      }    
+
+    ]
+  }

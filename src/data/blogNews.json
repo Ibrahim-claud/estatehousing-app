@@ -1,0 +1,10 @@
+{
+    "blogNews": [
+      {
+        "id": "01",
+        "newsImage": "./src/assets/image/galleryImg1.jpg",
+        "newsDate": "04 March, 2025",
+        "news": ""
+      }
+    ]
+  }

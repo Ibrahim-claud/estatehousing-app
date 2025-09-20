@@ -1,0 +1,9 @@
+{
+  "contactDetails": [
+    {
+      "id": "01",
+      "fullname": "James Smith",
+      "email": "james@mail.com"
+    } 
+  ]
+}
